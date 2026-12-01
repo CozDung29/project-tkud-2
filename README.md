@@ -1,4 +1,4 @@
-# Tóm Tắt Lý Thuyết Trọng Tâm: Kiểm Định Phi Tham Số Cho Dữ Liệu Ghép Cặp
+# Kiểm Định Phi Tham Số Cho Dữ Liệu Ghép Cặp
 
 Tài liệu này tổng hợp toàn bộ **lý thuyết thống kê cốt lõi**, **công thức toán học**, **giả định**, **quy trình thực hiện** và **so sánh các kiểm định** cho đồ án môn **Thống Kê Ứng Dụng**: **Wilcoxon Signed-Rank Test** và **McNemar's Test**.
 
@@ -11,7 +11,7 @@ Tài liệu này tổng hợp toàn bộ **lý thuyết thống kê cốt lõi**
 | Tiêu chí | Dữ liệu ghép cặp (Paired / Dependent) | Dữ liệu độc lập (Independent) |
 | :--- | :--- | :--- |
 | **Cấu trúc mẫu** | Cùng một đối tượng được đo 2 lần (Trước – Sau) hoặc các cặp được ghép tương đồng (1:1 matched pairs). | Hai nhóm đối tượng hoàn toàn tách biệt, không liên quan nhau. |
-| **Tương quan** | Các quan sát trong cùng một cặp có tương quan: $\text{Cov}(X_i, Y_i) \neq 0$. | Các quan sát giữa hai nhóm độc lập: $\text{Cov}(X_i, Y_j) = 0$. |
+| **Tương quan** | Các quan sát trong cùng một cặp có tương quan: $\mathrm{Cov}(X_i, Y_i) \neq 0$. | Các quan sát giữa hai nhóm độc lập: $\mathrm{Cov}(X_i, Y_j) = 0$. |
 | **Kiểm định liên tục / thứ bậc** | Paired $t$-test (tham số) / **Wilcoxon Signed-Rank Test** (phi tham số). | Independent $t$-test (tham số) / Mann–Whitney $U$ Test (phi tham số). |
 | **Kiểm định nhị phân** | **McNemar's Test**. | Chi-Square Test of Independence / Fisher's Exact Test. |
 | **Hậu quả dùng sai** | Dùng kiểm định độc lập cho dữ liệu ghép cặp làm mất lợi thế giảm phương sai theo cặp và sai lệch sai số chuẩn. | Dùng kiểm định ghép cặp cho hai nhóm độc lập là sai về mặt toán học vì không có cặp tương ứng. |
@@ -53,7 +53,7 @@ Tài liệu này tổng hợp toàn bộ **lý thuyết thống kê cốt lõi**
      $$\mu_W = \frac{n_r(n_r + 1)}{4}$$
      $$\sigma_W^2 = \frac{n_r(n_r + 1)(2n_r + 1)}{24} - \frac{\sum_j (t_j^3 - t_j)}{48}$$
      trong đó $t_j$ là số lượng phần tử trong nhóm trùng hạng thứ $j$. Thống kê chuẩn hóa:
-     $$Z = \frac{W - \mu_W}{\sigma_W} \sim \mathcal{N}(0, 1), \qquad p = 2\bigl(1 - \Phi(|Z|)\bigr) = \operatorname{erfc}\!\left(\frac{|Z|}{\sqrt{2}}\right)$$
+     $$Z = \frac{W - \mu_W}{\sigma_W} \sim \mathcal{N}(0, 1), \qquad p = 2\bigl(1 - \Phi(|Z|)\bigr) = \mathrm{erfc}\!\left(\frac{|Z|}{\sqrt{2}}\right)$$
 
 ### 2.5. So sánh Wilcoxon Signed-Rank với các kiểm định khác
 
